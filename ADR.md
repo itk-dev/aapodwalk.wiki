@@ -3,7 +3,7 @@
 
 | Decision      | Decision date | Comments |
 | ------------- | ------------- | -------- |
-|  Create a frontend with React and an api with Symfony | 23-10-2022 | We chose to do this to promote decoupling, hoping to make it easier to maintain, scale, and evolve the individual parts of the system independently |
+|  Create a frontend with React and an api with Symfony | 23-10-2022 | We chose to do this to promote decoupling, hoping to make it easier to maintain, scale, and evolve the individual parts of the system independently, and in the hope that a user will use the api for creating entities |
 |  Use datafordeler map | 23-10-2022 | Do to GDPR, we can only use the map from [datafordeleren](https://confluence.sdfi.dk/pages/viewpage.action?pageId=16056489) |
 |  Use React to implement web app | 23-10-2022 | Because this is what our teams is most experienced in |
 | *Not* creating users in the web app | 23-10-2022 | To make the frontend as simple as possible we avoid any user login |
