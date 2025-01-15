@@ -5,3 +5,7 @@
 |  Use React to implement web app | 23-10-2022 | Because this is what our teams is most experienced in |
 | *Not* creating users in the web app | 23-10-2022 | To make the frontend as simple as possible we avoid any user login |
 |  Replace datafordeler map with [OpenStreetMap](https://www.openstreetmap.org/), implemented with [ReactLeaflet](https://react-leaflet.js.org/) - add consent prompt for storing ip addresses | 04-12-2024 | New insights into GDPR made us decide this, Open Street Map loads faster and is simpler to implement and maintain |
+| Darkmode default | 05-12-2024 | To save time, we force the user in darkmode |
+
+
+
