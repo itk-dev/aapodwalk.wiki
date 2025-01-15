@@ -1,5 +1,8 @@
-[ADR of api](https://github.com/itk-dev/aapodwalk_api/wiki/ADR)
+# ADR 
 
+[What is this?](https://github.com/joelparkerhenderson/architecture-decision-record)
+
+[ADR of api](https://github.com/itk-dev/aapodwalk_api/wiki/ADR)
 
 | Decision      | Decision date | Comments |
 | ------------- | ------------- | -------- |
